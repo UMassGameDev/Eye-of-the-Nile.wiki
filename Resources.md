@@ -1,3 +1,5 @@
+Important resources that are super helpful. Everything related to the club can be found here. If you have any questions, ask in the Discord!
+
 ### General resources
 * Concept and Brainstorming: https://docs.google.com/document/d/11t10SskIkxHcFOvsnJHaeeMQuIM5M7cjp78eWNINZHs/edit?usp=sharing
 * Trello (To-Do List): https://trello.com/w/umgdgame1
@@ -12,5 +14,3 @@
 ### Misc
 * Engage Page: https://umasslowellclubs.campuslabs.com/engage/organization/gamedev
 * Meeting Notes (2023-24): https://docs.google.com/document/d/1egyCQVXXphdjudPZNmRyfhJ-Z-QoheQdk2nYO2TiOj4/edit#heading=h.dapw9fy6vsyq
-
-If you have any questions, ask in the Discord!
