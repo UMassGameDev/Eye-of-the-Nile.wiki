@@ -1,5 +1,3 @@
-# Resources
-
 ### General resources
 * Concept and Brainstorming: https://docs.google.com/document/d/11t10SskIkxHcFOvsnJHaeeMQuIM5M7cjp78eWNINZHs/edit?usp=sharing
 * Trello (To-Do List): https://trello.com/w/umgdgame1
