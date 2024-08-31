@@ -8,7 +8,8 @@
 * GitHub: https://github.com/UMassGameDevClub/Game-1
 * Documentation: https://umassgamedevclub.github.io/Game-1/
 * Setup GitHub and Unity: https://www.youtube.com/watch?v=lgR-_ZjdxCQ.
-NOTE: when you first download GitHub Desktop, your first need to CLONE the repository.
+
+NOTE: when you first download GitHub Desktop, your first need to CLONE the repository (missed in the video).
 
 ### Misc
 * Engage Page: https://umasslowellclubs.campuslabs.com/engage/organization/gamedev
