@@ -5,9 +5,10 @@
 * Character Art Concept and Brainstorming: https://docs.google.com/document/d/1ASNCgW_RBkhziFn8s2Xmf6_M6HAjgA1z3bzi4AnBfGE/edit
 
 ### Technical resources
+* GitHub: https://github.com/UMassGameDevClub/Game-1
+* Documentation: https://umassgamedevclub.github.io/Game-1/
 * Setup GitHub and Unity: https://www.youtube.com/watch?v=lgR-_ZjdxCQ.
 NOTE: when you first download GitHub Desktop, your first need to CLONE the repository.
-* Documentation: https://umassgamedevclub.github.io/Game-1/
 
 ### Misc
 * Engage Page: https://umasslowellclubs.campuslabs.com/engage/organization/gamedev
