@@ -4,12 +4,15 @@ Important resources that are super helpful. Everything related to the club can b
 * Concept and Brainstorming: https://docs.google.com/document/d/11t10SskIkxHcFOvsnJHaeeMQuIM5M7cjp78eWNINZHs/edit?usp=sharing
 * Trello (To-Do List): https://trello.com/w/umgdgame1
 * Meeting Notes: https://docs.google.com/document/d/1xGMVWaAMLRChIWEx2s0biSpXUwDf0HFW3qvdpM_uh6M/edit#heading=h.dapw9fy6vsyq
-* Character Art Concept and Brainstorming: https://docs.google.com/document/d/1ASNCgW_RBkhziFn8s2Xmf6_M6HAjgA1z3bzi4AnBfGE/edit
 
 ### Technical resources
 * GitHub: https://github.com/UMassGameDevClub/Game-1
 * Documentation: https://umassgamedevclub.github.io/Game-1/
 * Setup GitHub and Unity: https://www.youtube.com/watch?v=lgR-_ZjdxCQ. NOTE: when you first download GitHub Desktop, your first need to CLONE the repository.
+
+### Art resources
+* Character Art Concept and Brainstorming: https://docs.google.com/document/d/1ASNCgW_RBkhziFn8s2Xmf6_M6HAjgA1z3bzi4AnBfGE/edit
+* Character Art Style Guide: https://drive.google.com/file/d/1I_SaQDLQQKE-GGkH-ETczy7Rby8jHc0j/view?usp=drive_link
 
 ### Misc
 * Engage Page: https://umasslowellclubs.campuslabs.com/engage/organization/gamedev
