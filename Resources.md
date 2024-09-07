@@ -13,6 +13,9 @@ Important resources that are super helpful. Everything related to the club can b
 
 ### Art resources
 * Character Art Concept and Brainstorming: https://docs.google.com/document/d/1ASNCgW_RBkhziFn8s2Xmf6_M6HAjgA1z3bzi4AnBfGE/edit
+* Background, Location, and Map Concept and Brainstorming: https://docs.google.com/document/d/1Z5eJxSf6cUlkPsRwG89ExsBWNMovMIVfnS10OAuOJVM/edit
+* Item and Sprite Art Concept and Brainstorming: https://docs.google.com/document/d/1FJTYF1aolP7EE87qxAA7gvFx32UZCJoDWaYhkI0Rwl8/edit
+* Cutscenes and Animations Concept and Brainstorming: https://docs.google.com/document/d/1aTUKHHBzZJyE77YgYscRoMTBcqmfTrD8JPRdZtH-TAE/edit
 * Character Art Style Guide: https://drive.google.com/file/d/1I_SaQDLQQKE-GGkH-ETczy7Rby8jHc0j/view?usp=drive_link
 
 ### Misc
